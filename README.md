@@ -1,2 +1,2 @@
 # delta-demo
-This is my first repo
+This is a demo file for git & github
